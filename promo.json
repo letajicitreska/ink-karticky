@@ -1,17 +1,6 @@
 {
  "courses": [
   {
-   "id": "usmirovani-a-pece-o-rany",
-   "title": "Usmiřování a péče o rány",
-   "sub": "den v Brně",
-   "date": "2026-12-11",
-   "time": "09:00",
-   "level": "Pokročilý",
-   "format": "Jednodenní",
-   "desc": "Umění vyslechnout si dopady našeho jednání na druhé bez obran a studu otvírá dveře usmíření.",
-   "url": "https://nenasilnakomunikace.org/kurz/usmirovani-a-pece-o-rany/"
-  },
-  {
    "id": "uvod-do-nenasilne-komunikace-vikend-v-brne-34",
    "title": "Úvod do nenásilné komunikace",
    "sub": "víkend v Brně",
@@ -89,17 +78,6 @@
    "url": "https://nenasilnakomunikace.org/kurz/zvladani-reaktivity-od-automatickych-reakci-k-vedomym-odpovedim-vikend-v-brne/"
   },
   {
-   "id": "spolu-v-rozhovoru",
-   "title": "Spolu v rozhovoru: O nás a našem vztahu",
-   "sub": "valentýnský víkend v Brně",
-   "date": "2027-02-13",
-   "time": "09:30",
-   "level": "Zkušený",
-   "format": "Víkend",
-   "desc": "Pomocí nenásilné komunikace budeme objevovat, co nám pomáhá naslouchat si, mluvit o důležitých věcech, zvládat neshody a pečovat o blízkost.",
-   "url": "https://nenasilnakomunikace.org/kurz/spolu-v-rozhovoru/"
-  },
-  {
    "id": "uvod-do-nenasilne-komunikace-vikend-v-praze-26",
    "title": "Úvod do nenásilné komunikace",
    "sub": "víkend v Praze",
@@ -109,6 +87,17 @@
    "format": "Víkend",
    "desc": "Dopřejte si intenzivní víkendový vstup do světa nenásilné komunikace a vybudujte si pevné základy, které můžete dále rozvíjet.",
    "url": "https://nenasilnakomunikace.org/kurz/uvod-do-nenasilne-komunikace-vikend-v-praze-26/"
+  },
+  {
+   "id": "spolu-v-rozhovoru",
+   "title": "Spolu v rozhovoru: O nás a našem vztahu",
+   "sub": "valentýnský víkend v Brně",
+   "date": "2027-02-13",
+   "time": "09:30",
+   "level": "Zkušený",
+   "format": "Víkend",
+   "desc": "Pomocí nenásilné komunikace budeme objevovat, co nám pomáhá naslouchat si, mluvit o důležitých věcech, zvládat neshody a pečovat o blízkost.",
+   "url": "https://nenasilnakomunikace.org/kurz/spolu-v-rozhovoru/"
   },
   {
    "id": "zaklady-nenasilne-komunikace-dlouhodoby-kurz-v-brne",
@@ -219,6 +208,17 @@
    "format": "Víkend",
    "desc": "Dopřejte si intenzivní víkendový vstup do světa nenásilné komunikace a vybudujte si pevné základy, které můžete dále rozvíjet.",
    "url": "https://nenasilnakomunikace.org/kurz/uvod-do-nenasilne-komunikace-vikend-v-brne-36/"
+  },
+  {
+   "id": "4-kroky-k-sobe-nenasilna-komunikace-prozitkem-den-v-brne",
+   "title": "4 kroky k sobě: Nenásilná komunikace prožitkem",
+   "sub": "den v Brně",
+   "date": "2027-04-03",
+   "time": "09:00",
+   "level": "Začátečník",
+   "format": "Jednodenní",
+   "desc": "Věnujte celý den sebe napojení skrze 4 kroky nenásilné komunikace - pozorování, pocity, potřeby a prosby.",
+   "url": "https://nenasilnakomunikace.org/kurz/4-kroky-k-sobe-nenasilna-komunikace-prozitkem-den-v-brne/"
   }
  ],
  "podcast": [
